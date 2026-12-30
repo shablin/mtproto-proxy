@@ -1,6 +1,6 @@
 # MTProto Proxy 🌐
 > [!NOTE]
-> **Last Update:** _2026-12-30 05:18:11 UTC_
+> **Last Update:** _2026-12-30 13:46:18 UTC_
 
 This repository provides auto-updating proxies for Telegram to help you bypass the messenger's restrictions in Russia 🇷🇺
 
@@ -19,27 +19,27 @@ Proxies are updated every **4 hours**, after which tracking is conducted, which 
 ## 📊 Stats
 | 🔢 Total | 🟢 Alive | 🔴 Dead | ⚡ Avg. Latency | 📈 Rate |
 | :-------: | :------: | :-----: | :-------------: | :------: |
-| 360 | 332 |28 | 329.95 ms | 92.2% _(Good)_ |
+| 318 | 293 |25 | 298.96 ms | 92.1% _(Good)_ |
 ## 🌐 Top 20 Fastest Proxies
 | 🖥️ Host | ⚡ Latency (ms) | 🔗 Link |
 | -------- | :-------------: | ------- |
-| 5.78.77.99 | 50.69 | [Connect](https://t.me/proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d) |
-| 66.187.6.244 | 82.3 | [Connect](https://t.me/proxy?server=66.187.6.244&port=8443&secret=eed6d155dc3f345d60f8dfd04fd23d003b646c2e676f6f676c652e636f6d) |
-| 37.49.227.53 | 105.48 | [Connect](https://t.me/proxy?server=37.49.227.53&port=8443&secret=dd104462821249bd7ac519130220c25d09) |
-| 62.60.223.70 | 105.89 | [Connect](https://t.me/proxy?server=62.60.223.70&port=8080&secret=104462821249bd7ac519130220c25d09) |
-| 195.10.227.48 | 107.06 | [Connect](https://t.me/proxy?server=195.10.227.48&port=443&secret=5ec23bf5a3e0af6002eedf02a9577237) |
-| 62.60.223.105 | 107.28 | [Connect](https://t.me/proxy?server=62.60.223.105&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.80 | 107.68 | [Connect](https://t.me/proxy?server=62.60.223.80&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 213.207.241.22 | 108.64 | [Connect](https://t.me/proxy?server=213.207.241.22&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 91.234.147.45 | 109.38 | [Connect](https://t.me/proxy?server=91.234.147.45&port=2020&secret=00000000000000000000000000000000) |
-| 62.60.184.159 | 111.1 | [Connect](https://t.me/proxy?server=62.60.184.159&port=2096&secret=79e344818749bd7ac519130220c25d09) |
-| 87.248.149.80 | 111.45 | [Connect](https://t.me/proxy?server=87.248.149.80&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 176.65.135.69 | 111.6 | [Connect](https://t.me/proxy?server=176.65.135.69&port=443&secret=dd79e7010200010007f0030386e24c3add) |
-| 62.60.184.226 | 111.63 | [Connect](https://t.me/proxy?server=62.60.184.226&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.184.22 | 111.74 | [Connect](https://t.me/proxy?server=62.60.184.22&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 95.156.227.199 | 111.81 | [Connect](https://t.me/proxy?server=95.156.227.199&port=443&secret=ddead02a7b43165bff19c4e544ec18552b) |
-| 213.207.241.25 | 111.83 | [Connect](https://t.me/proxy?server=213.207.241.25&port=7443&secret=79e344818749bd7ac519130220c25d09) |
-| 95.135.125.221 | 111.9 | [Connect](https://t.me/proxy?server=95.135.125.221&port=443&secret=eeb29543a0af6c4cc981d06b05608e25627777772e636c6f7564666c6172652e636f6d) |
-| 62.60.184.219 | 112.06 | [Connect](https://t.me/proxy?server=62.60.184.219&port=8880&secret=104462821249bd7ac519130220c25d09) |
-| 85.133.199.199 | 112.22 | [Connect](https://t.me/proxy?server=85.133.199.199&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.184.13 | 112.32 | [Connect](https://t.me/proxy?server=62.60.184.13&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 5.78.77.99 | 46.84 | [Connect](https://t.me/proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d) |
+| 66.187.6.244 | 55.45 | [Connect](https://t.me/proxy?server=66.187.6.244&port=8443&secret=eed6d155dc3f345d60f8dfd04fd23d003b646c2e676f6f676c652e636f6d) |
+| 212.118.53.195 | 104.26 | [Connect](https://t.me/proxy?server=212.118.53.195&port=443&secret=dd4482437e89f9af8929514eee7faaf61f) |
+| 23.109.214.191 | 109.17 | [Connect](https://t.me/proxy?server=23.109.214.191&port=29088&secret=dd18c8e0049b0e89ca6f28c0da51498c67) |
+| 194.29.79.85 | 109.29 | [Connect](https://t.me/proxy?server=194.29.79.85&port=443&secret=f3c5ccf0844f087ab745c874b249342d) |
+| 62.60.223.30 | 109.86 | [Connect](https://t.me/proxy?server=62.60.223.30&port=8080&secret=104462821249bd7ac519130220c25d09) |
+| 153.70.231.26 | 110.63 | [Connect](https://t.me/proxy?server=153.70.231.26&port=8443&secret=eea262a85059459051666c84c6cd173041786170692e6f7a6f6e2e7275) |
+| 153.70.231.49 | 110.88 | [Connect](https://t.me/proxy?server=153.70.231.49&port=8443&secret=eea02849a55daccdc7f7a05691b7ef7cd164726976652e676f6f676c652e636f6d) |
+| 85.133.200.13 | 111.13 | [Connect](https://t.me/proxy?server=85.133.200.13&port=8880&secret=79e344818749bd7ac519130220c25d09) |
+| 85.133.196.85 | 112.22 | [Connect](https://t.me/proxy?server=85.133.196.85&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.184.219 | 112.41 | [Connect](https://t.me/proxy?server=62.60.184.219&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.184.11 | 112.52 | [Connect](https://t.me/proxy?server=62.60.184.11&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 153.70.231.122 | 112.86 | [Connect](https://t.me/proxy?server=153.70.231.122&port=8443&secret=eed09fb30e9ba945e3eb272875413c8c94746974616e2e7061706572746561706f742e636f6d) |
+| 85.133.196.105 | 112.89 | [Connect](https://t.me/proxy?server=85.133.196.105&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.184.214 | 112.95 | [Connect](https://t.me/proxy?server=62.60.184.214&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 83.243.86.228 | 113.03 | [Connect](https://t.me/proxy?server=83.243.86.228&port=7443&secret=79e344818749bd7ac519130220c25d09) |
+| 87.248.144.191 | 113.11 | [Connect](https://t.me/proxy?server=87.248.144.191&port=2096&secret=79e344818749bd7ac519130220c25d09) |
+| 85.133.199.135 | 113.23 | [Connect](https://t.me/proxy?server=85.133.199.135&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.184.91 | 113.38 | [Connect](https://t.me/proxy?server=62.60.184.91&port=8880&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.184.192 | 113.39 | [Connect](https://t.me/proxy?server=62.60.184.192&port=2053&secret=79e344818749bd7ac519130220c25d09) |
