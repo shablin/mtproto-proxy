@@ -1,6 +1,6 @@
 # MTProto Proxy 🌐
 > [!NOTE]
-> **Last Update:** _2027-01-01 09:23:54 UTC_
+> **Last Update:** _2027-01-01 17:57:43 UTC_
 
 This repository provides auto-updating proxies for Telegram to help you bypass the messenger's restrictions in Russia 🇷🇺
 
@@ -19,27 +19,27 @@ Proxies are updated every **4 hours**, after which tracking is conducted, which 
 ## 📊 Stats
 | 🔢 Total | 🟢 Alive | 🔴 Dead | ⚡ Avg. Latency | 📈 Rate |
 | :-------: | :------: | :-----: | :-------------: | :------: |
-| 607 | 569 |38 | 288.01 ms | 93.7% _(Good)_ |
+| 604 | 533 |71 | 300.9 ms | 88.2% _(Good)_ |
 ## 🌐 Top 20 Fastest Proxies
 | 🖥️ Host | ⚡ Latency (ms) | 🔗 Link |
 | -------- | :-------------: | ------- |
-| 172.65.172.190 | 2.37 | [Connect](https://t.me/proxy?server=172.65.172.190&port=8443&secret=79e344818749bd7ac519130220c25d09) |
-| 3.144.37.1 | 18.85 | [Connect](https://t.me/proxy?server=3.144.37.1&port=7891&secret=ddf8f3b96d9f797eb13cd9896becd8d28a) |
-| 54.37.17.251 | 76.19 | [Connect](https://t.me/proxy?server=54.37.17.251&port=443&secret=ee11985e50ce5ca6ab48a4805eb490f1) |
-| 5.78.77.99 | 80.73 | [Connect](https://t.me/proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d) |
-| 62.60.223.125 | 81.6 | [Connect](https://t.me/proxy?server=62.60.223.125&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.170 | 81.84 | [Connect](https://t.me/proxy?server=62.60.223.170&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.45 | 82.08 | [Connect](https://t.me/proxy?server=62.60.223.45&port=8080&secret=104462821249bd7ac519130220c25d09) |
-| 85.133.196.50 | 82.53 | [Connect](https://t.me/proxy?server=85.133.196.50&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 85.133.196.18 | 82.72 | [Connect](https://t.me/proxy?server=85.133.196.18&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.120 | 82.77 | [Connect](https://t.me/proxy?server=62.60.223.120&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.50 | 82.87 | [Connect](https://t.me/proxy?server=62.60.223.50&port=8080&secret=104462821249bd7ac519130220c25d09) |
-| 85.133.196.60 | 82.92 | [Connect](https://t.me/proxy?server=85.133.196.60&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.70 | 82.99 | [Connect](https://t.me/proxy?server=62.60.223.70&port=8080&secret=104462821249bd7ac519130220c25d09) |
-| 85.133.196.150 | 83.08 | [Connect](https://t.me/proxy?server=85.133.196.150&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 85.133.196.180 | 83.28 | [Connect](https://t.me/proxy?server=85.133.196.180&port=8443&secret=104462821249bd7ac519130220c25d09) |
-| 62.60.223.40 | 83.96 | [Connect](https://t.me/proxy?server=62.60.223.40&port=8080&secret=104462821249bd7ac519130220c25d09) |
-| 51.158.187.113 | 84.06 | [Connect](https://t.me/proxy?server=51.158.187.113&port=38443&secret=ddca11911c0de0faffec7edbada55cab1e) |
-| 212.108.98.10 | 84.88 | [Connect](https://t.me/proxy?server=212.108.98.10&port=443&secret=dd1603010200010001fc030386e24c3add) |
-| 194.59.221.90 | 85.0 | [Connect](https://t.me/proxy?server=194.59.221.90&port=8444&secret=ee7577a125c7ad9c1d711adb2ebd0f6efc6465636174686c6f6e2e636f6d) |
-| 212.108.98.6 | 85.05 | [Connect](https://t.me/proxy?server=212.108.98.6&port=443&secret=dd1603010200010001fc030386e24c3add) |
+| 172.65.172.190 | 6.63 | [Connect](https://t.me/proxy?server=172.65.172.190&port=8443&secret=79e344818749bd7ac519130220c25d09) |
+| 5.78.77.99 | 7.54 | [Connect](https://t.me/proxy?server=5.78.77.99&port=443&secret=ee00000000000000000000000000000000616e6e6173682e636f6d) |
+| harry-butter.my-miner.info | 45.69 | [Connect](https://t.me/proxy?server=harry-butter.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09) |
+| 3.144.37.1 | 47.3 | [Connect](https://t.me/proxy?server=3.144.37.1&port=7891&secret=ddf8f3b96d9f797eb13cd9896becd8d28a) |
+| web.my-miner.info | 63.63 | [Connect](https://t.me/proxy?server=web.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09) |
+| api.my-miner.info | 107.75 | [Connect](https://t.me/proxy?server=api.my-miner.info&port=8443&secret=104462821249bd7ac519130220c8dd09) |
+| 37.49.229.43 | 138.43 | [Connect](https://t.me/proxy?server=37.49.229.43&port=8443&secret=dd71889eb517157210d61df330a5f11d95) |
+| 37.114.37.93 | 139.77 | [Connect](https://t.me/proxy?server=37.114.37.93&port=443&secret=ee100bf723c989ac93cf96a44e108fe87e6769746875622e636f6d) |
+| 185.206.171.83 | 140.34 | [Connect](https://t.me/proxy?server=185.206.171.83&port=8443&secret=2adab36179e7a39026adf74034615248) |
+| 3.125.160.55 | 142.93 | [Connect](https://t.me/proxy?server=3.125.160.55&port=443&secret=e8da6fda391b335dff2083634c9e7db5) |
+| 31.15.17.200 | 143.78 | [Connect](https://t.me/proxy?server=31.15.17.200&port=443&secret=eeb0a5f3e383cd2ceec0f0241fa9b7b1387777772e636c6f7564666c6172652e636f6d) |
+| 45.94.31.240 | 144.61 | [Connect](https://t.me/proxy?server=45.94.31.240&port=443&secret=104462821249bd7ac519130220c25d09) |
+| 144.31.148.11 | 146.17 | [Connect](https://t.me/proxy?server=144.31.148.11&port=443&secret=db047914d9f76a203ca9e2d3d78edd03) |
+| 62.60.223.70 | 147.92 | [Connect](https://t.me/proxy?server=62.60.223.70&port=8080&secret=104462821249bd7ac519130220c25d09) |
+| 85.133.196.130 | 148.33 | [Connect](https://t.me/proxy?server=85.133.196.130&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.223.40 | 148.38 | [Connect](https://t.me/proxy?server=62.60.223.40&port=8080&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.223.125 | 148.49 | [Connect](https://t.me/proxy?server=62.60.223.125&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.223.30 | 148.56 | [Connect](https://t.me/proxy?server=62.60.223.30&port=8080&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.223.120 | 148.58 | [Connect](https://t.me/proxy?server=62.60.223.120&port=8443&secret=104462821249bd7ac519130220c25d09) |
+| 62.60.223.105 | 148.6 | [Connect](https://t.me/proxy?server=62.60.223.105&port=8443&secret=104462821249bd7ac519130220c25d09) |
